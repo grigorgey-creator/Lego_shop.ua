@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Каталог - Lego Brick Master</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; }
+        nav { background: #333; display: flex; justify-content: center; padding: 10px; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; }
+        .container { padding: 20px; }
+        .product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px; }
+        .product-card { border: 1px solid #ddd; padding: 15px; border-radius: 8px; text-align: center; }
+        .price { color: #d11013; font-weight: bold; font-size: 1.2em; }
+        button { background: #007bff; color: white; border: none; padding: 8px; border-radius: 5px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Головна</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="favorites.html">Улюблене</a>
+        <a href="cart.html">Кошик</a>
+    </nav>
+    <div class="container">
+        <h2 id="sw">Star Wars</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <div style="height:150px; background:#eee; margin-bottom:10px;">📦 Картинка</div>
+                <h3>Дарт Вейдер</h3>
+                <p class="price">450 грн</p>
+                <a href="product1.html"><button>Детальніше</button></a>
+            </div>
+            <div class="product-card">
+                <div style="height:150px; background:#eee; margin-bottom:10px;">📦 Картинка</div>
+                <h3>Малюк Йода</h3>
+                <p class="price">320 грн</p>
+                <a href="product1.html"><button>Детальніше</button></a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
